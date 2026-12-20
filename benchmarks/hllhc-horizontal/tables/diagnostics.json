@@ -1,0 +1,42 @@
+{
+  "P4_allowed": false,
+  "both_lower_vs_micado": {
+    "ils": 10,
+    "miqp_gram_warm": 10
+  },
+  "checked_replays": 318,
+  "development": 80,
+  "invalid": [
+    "P3-7001-2-12-benders_warm",
+    "P3-7009-2-12-miqp_gram_warm"
+  ],
+  "max_overrun_s": 6.424493499998789,
+  "max_repeat_error_um": 2.842170943040401e-14,
+  "max_valid_overrun_s": 0.05974960000094143,
+  "optimization_calls": 178,
+  "rms_down_peak_up": [
+    7005,
+    7006
+  ],
+  "same_support": 8,
+  "selected": "gram",
+  "small": {
+    "cases": 8,
+    "max_relative_error": 6.379247810631098e-14,
+    "supports": 113344
+  },
+  "status_counts": {
+    "OPTIMAL": 11,
+    "PREP_TIMEOUT": 2,
+    "TIME_LIMIT": 167,
+    "budget_exhausted_or_converged": 40,
+    "heuristic_done": 20
+  },
+  "validation": 240,
+  "validation_seeds": 10,
+  "verified": 11,
+  "warm_medians_mm2": {
+    "gram": 3.663814210247796,
+    "resid": 3.893265874291702
+  }
+}

@@ -32,7 +32,7 @@ and every resulting corrector kick vector $\theta$ is independently re-injected 
 
 - **Time-limited incumbents on the full ring:** On the full 281-corrector horizontal problem under finite solver time budgets, the MILP solver acts as a time-limited search returning **feasible incumbents** alongside dual lower bounds—not proven full-ring global optima.
 - **No equal-time superiority claim:** Mathematical programming search trades substantially more computation time than greedy MICADO for candidate refinements under tight kick bounds.
-- **No published benchmark numbers or output files:** Because the specific Gurobi license tier used during initial local exploration was not verified for public benchmark publication, **no empirical comparison percentages, solver timing tables, or raw output files are included in this repository**. Users with an appropriate Gurobi license can run the full pipeline locally to generate their own results.
+- **No benchmark numbers from the original restricted-license runs:** Because the specific Gurobi license tier used during initial local exploration was not verified for public benchmark publication, **no empirical comparison percentages, solver timing tables, or raw output files from those runs are included in this repository**. Users with an appropriate Gurobi license can run the full pipeline locally to generate their own results.
 
 ---
 
@@ -157,3 +157,7 @@ Writes local per-case records under `outputs/cases/` and local summary files und
 
 - Original source code in this repository is licensed under the [MIT License](LICENSE).
 - Upstream `xsuite/xtrack` software and the public HL-LHC v1.5 lattice model fetched at runtime are developed by CERN and contributors under the Apache License 2.0 (see [NOTICE](NOTICE)).
+
+## Follow-up benchmark
+
+The [Gurobi 13 academic-license follow-up](benchmarks/hllhc-horizontal/README.md) reports a separate, preregistered comparison with an equal-budget local-search baseline. It includes the recorded data and a solver-free reanalysis script.
