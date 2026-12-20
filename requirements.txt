@@ -1,0 +1,8 @@
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.2
+xobjects==0.8.0
+xdeps==0.11.2
+xpart==0.23.18
+xtrack==0.112.0
+gurobipy==14.0.0

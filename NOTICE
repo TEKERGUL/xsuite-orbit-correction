@@ -1,0 +1,25 @@
+Third-Party Notices and Upstream Model Attribution
+==================================================
+
+This repository contains original simulation and mathematical optimization code
+licensed under the MIT License (see LICENSE). No third-party lattice files or
+upstream tutorial scripts are bundled in this repository.
+
+1. Upstream Accelerator Simulation Library and Public HL-LHC Lattice Model
+   - Project: Xsuite / Xtrack (https://github.com/xsuite/xtrack)
+   - Version pinned: v0.112.0
+   - License: Apache License 2.0 (Copyright CERN)
+   - Public HL-LHC v1.5 thick lattice file fetched at runtime by
+     `scripts/fetch_hllhc_lattice.py`:
+     `test_data/hllhc15_thick/lhc_thick_with_knobs.json` at tag `v0.112.0`
+     (SHA-256: 448f73b8cd43be412760157225e08f91a536b1afa38fb18e3a315f8d7d05d674).
+   - Monitor/corrector naming conventions (`bpm.*` excluding `_entry`/`_exit`
+     and `mcb.*h\..*`) and random quadrupole misalignment conventions in
+     `src/xsuite_replay.py` and `src/inspect_lhc_setup.py` follow the public
+     Xsuite trajectory-correction documentation:
+     https://xsuite.readthedocs.io/en/latest/trajectory_correction.html
+
+2. Gurobi Optimizer (`gurobipy`)
+   - Running the MILP/MIQP optimization routines requires a valid Gurobi
+     Optimizer installation and license compliant with Gurobi Optimization,
+     LLC licensing terms.

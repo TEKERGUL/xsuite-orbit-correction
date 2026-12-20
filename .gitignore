@@ -1,0 +1,33 @@
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Local Xtrack compiled C kernels
+.build_cache/
+*.so
+*.pyd
+*.dll
+*.obj
+*.exp
+*.lib
+
+# Downloaded upstream lattice data & locally generated simulation outputs
+data/
+outputs/
+*.npz
+*.jsonl
+
+# Logs, secrets, licenses, and local documents
+*.log
+.env
+.env.*
+*.lic
+gurobi.lic
+*.key
+*.pem
+cv/
